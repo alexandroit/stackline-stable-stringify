@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/stable-stringify/)** | **[npm](https://www.npmjs.com/package/@stackline/stable-stringify)** | **[Issues](https://github.com/alexandroit/stackline-stable-stringify/issues)** | **[Repository](https://github.com/alexandroit/stackline-stable-stringify)**
 
-**Current package version:** `1.0.6`
+**Current package version:** `1.0.7`
 
 ---
+
+## What's new in 1.0.7
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 7).
 
 ## Why this package?
 
@@ -48,7 +56,7 @@ small, tested runtime while keeping the established call shape.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/stable-stringify@1.0.6` |
+| Package | `@stackline/stable-stringify@1.0.7` |
 | Node.js runtime | `>=14.17.0` |
 | CommonJS / primary entry | `./dist/index.cjs` |
 | ES module entry | `./dist/index.js` |
